@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.piezalabs/datos-argentina",
+  "title": "PiezaLabs: discapacidad, monotributo y feriados de Argentina",
+  "description": "Argentina: nomenclador de discapacidad por mes, categorías de monotributo y feriados 2027.",
+  "version": "1.0.0",
+  "websiteUrl": "https://piezalabs.com/datos-argentina-mcp/",
+  "repository": {
+    "url": "https://github.com/piezalabs/datos-argentina-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://piezalabs.com/mcp"
+    }
+  ]
+}
