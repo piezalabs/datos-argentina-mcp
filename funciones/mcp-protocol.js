@@ -16,6 +16,7 @@ export const SERVER_INFO = {
   name: "com.piezalabs/datos-argentina",
   title: "PiezaLabs: discapacidad, monotributo y feriados de Argentina",
   version: "1.0.0",
+  icons: [{ src: "https://piezalabs.com/icono-512.png", mimeType: "image/png", sizes: ["512x512"] }],
 };
 const CAPABILITIES = { tools: {} };
 const INSTRUCTIONS =
