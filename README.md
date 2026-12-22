@@ -21,7 +21,7 @@ https://piezalabs.com/mcp
 | Monotributo | Categorías, topes de facturación y cuotas | [ARCA](https://www.arca.gob.ar/monotributo/categorias.asp) | Febrero y agosto |
 | Feriados 2027 | Feriados nacionales y días no laborables | [Ley 27.399](https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835) y normas publicadas en el Boletín Oficial | Cuando se publica la norma del año |
 
-Los feriados trasladables pueden cambiar hasta que se publique la norma del año.
+Los trasladables ya están en el lunes que les toca por la ley. Hasta que se publique la norma del año faltan los días no laborables turísticos y puede correrse el sábado 20 de noviembre: cada respuesta lo avisa.
 
 ## Cómo conectarlo
 
@@ -48,7 +48,7 @@ Respuestas del servidor el 21/12/2026:
 - «¿Y Estimulación Temprana en la Patagonia?» → $ 446.315,48 por mes; $ 535.578,58 con el adicional del 20 %.
 - «¿Cuánto vale el Módulo Integral Intensivo de rehabilitación?» → $ 194.379,71 por semana.
 - «Facturé $ 20.000.000 en 12 meses con servicios, ¿qué categoría de monotributo me toca?» → C, cuota de $ 66.020,12, si los demás parámetros (superficie, energía, alquileres) no la suben.
-- «¿Qué feriados hay en junio de 2027?» → 20/6 (Belgrano) y 21/6 (Güemes, trasladado del 17/6, a confirmar).
+- «¿Qué feriados hay en junio de 2027?» → 20/6 (Belgrano) y 21/6 (Güemes, trasladado del 17/6).
 
 ## Privacidad
 
@@ -83,7 +83,7 @@ Free, public, read-only remote [MCP](https://modelcontextprotocol.io/) server wi
 - **Endpoint:** `https://piezalabs.com/mcp` (Streamable HTTP, no authentication)
 - **Disability care fee schedule** (*nomenclador de discapacidad*), by month. Source: resolutions in the Boletín Oficial, Argentina's official gazette.
 - **Monotributo** (simplified tax regime for the self-employed): categories, revenue caps and monthly payments. Source: ARCA, the national tax agency.
-- **2027 public holidays.** Source: Law 27,399 and official gazette. Movable holidays may change until the yearly rule is published.
+- **2027 public holidays.** Source: Law 27,399 and official gazette. Movable holidays are already on their legal date. Until the yearly rule is published, tourist bridge days are missing and Saturday 20 November may still move.
 
 **Tools**
 
